@@ -1,0 +1,35 @@
+[
+  {
+    "case_id": "CGI-QA-001",
+    "workflow": "client onboarding",
+    "layer": "api",
+    "status": "pass"
+  },
+  {
+    "case_id": "CGI-QA-002",
+    "workflow": "trade lifecycle validation",
+    "layer": "api",
+    "status": "fail",
+    "error": "missing field account_status in response payload"
+  },
+  {
+    "case_id": "CGI-QA-003",
+    "workflow": "holdings valuation summary",
+    "layer": "database",
+    "status": "fail",
+    "error": "valuation mismatch between portfolio summary and downstream dashboard"
+  },
+  {
+    "case_id": "CGI-QA-004",
+    "workflow": "advisor dashboard smoke test",
+    "layer": "ui",
+    "status": "pass"
+  },
+  {
+    "case_id": "CGI-QA-005",
+    "workflow": "cash movement approval flow",
+    "layer": "ui",
+    "status": "fail",
+    "error": "timeout waiting for downstream approval status"
+  }
+]

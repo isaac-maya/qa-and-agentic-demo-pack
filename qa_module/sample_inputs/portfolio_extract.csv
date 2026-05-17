@@ -1,0 +1,6 @@
+position_id,account_id,valuation_date,market_value,source_system
+POS-1001,ACCT-7781,2026-05-15,125000.00,aladdin
+POS-1002,ACCT-7782,2026-05-15,0.00,dimension
+POS-1003,,2026-05-15,25000.00,aladdin
+POS-1003,ACCT-7784,2026-05-15,25000.00,aladdin
+POS-1005,ACCT-7785,2026-05-20,87500.00,legacy_feed
